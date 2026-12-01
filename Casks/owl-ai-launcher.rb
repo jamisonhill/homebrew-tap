@@ -1,6 +1,6 @@
 cask "owl-ai-launcher" do
-  version "1.0.7"
-  sha256 "0ecbefc73cc93d8a50b11c9a7df93bd105246cb357dbac9de07558787adf1507"
+  version "1.0.8"
+  sha256 "0627319a6e75383d21eb35de012530fdd3f55e96aae95d348ccd46bdba6ddaec"
 
   url "https://github.com/jamisonhill/claude-launcher/releases/download/v#{version}/OWL-AI-Launcher-#{version}.dmg"
   name "OWL — AI Launcher"
