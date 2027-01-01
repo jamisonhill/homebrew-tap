@@ -2,8 +2,8 @@
 class Qw < Formula
   desc "QuietWing Passwords in the terminal: read secrets and pass them to commands"
   homepage "https://obedworks.com/support/quietwing/command-line/"
-  url "https://github.com/jamisonhill/homebrew-tap/releases/download/qw-0.2.0/qw-0.2.0.tar.gz"
-  sha256 "ec83cec8e6e01efa5994cc799d22707a9c778815aeb737e71e5d34f8c493f9bd"
+  url "https://github.com/jamisonhill/homebrew-tap/releases/download/qw-0.3.0/qw-0.3.0.tar.gz"
+  sha256 "d3cf8a6e02ed1b0fab3408e2c5b70180d4b0209cd17df2c1e0f02a6de59d3eb6"
 
   depends_on "node"
 
